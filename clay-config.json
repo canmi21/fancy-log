@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "dev": "cargo run",
+    "publish": "cargo publish",
+    "lint": "cargo fmt --all",
+    "build": "cargo build",
+    "remove": "cargo remove",
+    "clean": "cargo clean",
+    "add": "cargo add",
+    "install": "cargo install --path ."
+  }
+}
